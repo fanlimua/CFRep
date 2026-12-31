@@ -1,0 +1,4961 @@
+[
+  {
+    "filename": "deadlift_diag_m1_6_6.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111111000000",
+    "rep_count": 6,
+    "segments": [
+      {
+        "start": 61,
+        "end": 87,
+        "label": "rep"
+      },
+      {
+        "start": 121,
+        "end": 145,
+        "label": "rep"
+      },
+      {
+        "start": 172,
+        "end": 195,
+        "label": "rep"
+      },
+      {
+        "start": 224,
+        "end": 250,
+        "label": "rep"
+      },
+      {
+        "start": 277,
+        "end": 301,
+        "label": "rep"
+      },
+      {
+        "start": 332,
+        "end": 357,
+        "label": "rep"
+      },
+      {
+        "start": 391,
+        "end": 428,
+        "label": "no-rep"
+      },
+      {
+        "start": 453,
+        "end": 480,
+        "label": "no-rep"
+      },
+      {
+        "start": 511,
+        "end": 541,
+        "label": "no-rep"
+      },
+      {
+        "start": 568,
+        "end": 592,
+        "label": "no-rep"
+      },
+      {
+        "start": 637,
+        "end": 658,
+        "label": "no-rep"
+      },
+      {
+        "start": 711,
+        "end": 752,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_diag_m2_6_5.mp4",
+    "exercise": "deadlift",
+    "binary_label": "11111100000",
+    "rep_count": 6,
+    "segments": [
+      {
+        "start": 99,
+        "end": 126,
+        "label": "rep"
+      },
+      {
+        "start": 148,
+        "end": 172,
+        "label": "rep"
+      },
+      {
+        "start": 200,
+        "end": 220,
+        "label": "rep"
+      },
+      {
+        "start": 248,
+        "end": 271,
+        "label": "rep"
+      },
+      {
+        "start": 302,
+        "end": 324,
+        "label": "rep"
+      },
+      {
+        "start": 356,
+        "end": 377,
+        "label": "rep"
+      },
+      {
+        "start": 408,
+        "end": 429,
+        "label": "no-rep"
+      },
+      {
+        "start": 455,
+        "end": 476,
+        "label": "no-rep"
+      },
+      {
+        "start": 496,
+        "end": 516,
+        "label": "no-rep"
+      },
+      {
+        "start": 540,
+        "end": 562,
+        "label": "no-rep"
+      },
+      {
+        "start": 583,
+        "end": 603,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_diag_m3_12_0.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 65,
+        "end": 96,
+        "label": "rep"
+      },
+      {
+        "start": 122,
+        "end": 147,
+        "label": "rep"
+      },
+      {
+        "start": 175,
+        "end": 199,
+        "label": "rep"
+      },
+      {
+        "start": 225,
+        "end": 251,
+        "label": "rep"
+      },
+      {
+        "start": 279,
+        "end": 304,
+        "label": "rep"
+      },
+      {
+        "start": 336,
+        "end": 358,
+        "label": "rep"
+      },
+      {
+        "start": 393,
+        "end": 418,
+        "label": "rep"
+      },
+      {
+        "start": 447,
+        "end": 474,
+        "label": "rep"
+      },
+      {
+        "start": 504,
+        "end": 529,
+        "label": "rep"
+      },
+      {
+        "start": 561,
+        "end": 588,
+        "label": "rep"
+      },
+      {
+        "start": 617,
+        "end": 645,
+        "label": "rep"
+      },
+      {
+        "start": 676,
+        "end": 705,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_diag_m4_7_6.mp4",
+    "exercise": "deadlift",
+    "binary_label": "1111111000000",
+    "rep_count": 7,
+    "segments": [
+      {
+        "start": 127,
+        "end": 160,
+        "label": "rep"
+      },
+      {
+        "start": 193,
+        "end": 216,
+        "label": "rep"
+      },
+      {
+        "start": 246,
+        "end": 269,
+        "label": "rep"
+      },
+      {
+        "start": 305,
+        "end": 329,
+        "label": "rep"
+      },
+      {
+        "start": 360,
+        "end": 387,
+        "label": "rep"
+      },
+      {
+        "start": 413,
+        "end": 436,
+        "label": "rep"
+      },
+      {
+        "start": 476,
+        "end": 502,
+        "label": "rep"
+      },
+      {
+        "start": 543,
+        "end": 563,
+        "label": "no-rep"
+      },
+      {
+        "start": 581,
+        "end": 603,
+        "label": "no-rep"
+      },
+      {
+        "start": 623,
+        "end": 646,
+        "label": "no-rep"
+      },
+      {
+        "start": 671,
+        "end": 683,
+        "label": "no-rep"
+      },
+      {
+        "start": 712,
+        "end": 728,
+        "label": "no-rep"
+      },
+      {
+        "start": 749,
+        "end": 771,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_diag_w1_9_3.mp4",
+    "exercise": "deadlift",
+    "binary_label": "100110111111",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 172,
+        "end": 213,
+        "label": "rep"
+      },
+      {
+        "start": 248,
+        "end": 274,
+        "label": "no-rep"
+      },
+      {
+        "start": 303,
+        "end": 324,
+        "label": "no-rep"
+      },
+      {
+        "start": 354,
+        "end": 380,
+        "label": "rep"
+      },
+      {
+        "start": 409,
+        "end": 432,
+        "label": "rep"
+      },
+      {
+        "start": 457,
+        "end": 477,
+        "label": "no-rep"
+      },
+      {
+        "start": 496,
+        "end": 520,
+        "label": "rep"
+      },
+      {
+        "start": 540,
+        "end": 565,
+        "label": "rep"
+      },
+      {
+        "start": 588,
+        "end": 610,
+        "label": "rep"
+      },
+      {
+        "start": 632,
+        "end": 657,
+        "label": "rep"
+      },
+      {
+        "start": 683,
+        "end": 707,
+        "label": "rep"
+      },
+      {
+        "start": 731,
+        "end": 755,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_diag_w2_9_6.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111000000011111",
+    "rep_count": 8,
+    "segments": [
+      {
+        "start": 81,
+        "end": 109,
+        "label": "rep"
+      },
+      {
+        "start": 136,
+        "end": 163,
+        "label": "rep"
+      },
+      {
+        "start": 186,
+        "end": 211,
+        "label": "rep"
+      },
+      {
+        "start": 249,
+        "end": 272,
+        "label": "no-rep"
+      },
+      {
+        "start": 290,
+        "end": 313,
+        "label": "no-rep"
+      },
+      {
+        "start": 332,
+        "end": 352,
+        "label": "no-rep"
+      },
+      {
+        "start": 377,
+        "end": 398,
+        "label": "no-rep"
+      },
+      {
+        "start": 419,
+        "end": 442,
+        "label": "no-rep"
+      },
+      {
+        "start": 462,
+        "end": 485,
+        "label": "no-rep"
+      },
+      {
+        "start": 504,
+        "end": 526,
+        "label": "no-rep"
+      },
+      {
+        "start": 553,
+        "end": 577,
+        "label": "rep"
+      },
+      {
+        "start": 603,
+        "end": 633,
+        "label": "rep"
+      },
+      {
+        "start": 657,
+        "end": 681,
+        "label": "rep"
+      },
+      {
+        "start": 710,
+        "end": 735,
+        "label": "rep"
+      },
+      {
+        "start": 764,
+        "end": 792,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_diag_w4_11_2.mp4",
+    "exercise": "deadlift",
+    "binary_label": "1011111110111",
+    "rep_count": 11,
+    "segments": [
+      {
+        "start": 55,
+        "end": 84,
+        "label": "rep"
+      },
+      {
+        "start": 113,
+        "end": 137,
+        "label": "no-rep"
+      },
+      {
+        "start": 170,
+        "end": 195,
+        "label": "rep"
+      },
+      {
+        "start": 224,
+        "end": 253,
+        "label": "rep"
+      },
+      {
+        "start": 277,
+        "end": 303,
+        "label": "rep"
+      },
+      {
+        "start": 333,
+        "end": 358,
+        "label": "rep"
+      },
+      {
+        "start": 387,
+        "end": 414,
+        "label": "rep"
+      },
+      {
+        "start": 443,
+        "end": 468,
+        "label": "rep"
+      },
+      {
+        "start": 501,
+        "end": 522,
+        "label": "rep"
+      },
+      {
+        "start": 550,
+        "end": 577,
+        "label": "no-rep"
+      },
+      {
+        "start": 603,
+        "end": 629,
+        "label": "rep"
+      },
+      {
+        "start": 661,
+        "end": 680,
+        "label": "rep"
+      },
+      {
+        "start": 713,
+        "end": 734,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_front_m1_13_0.mp4",
+    "exercise": "deadlift",
+    "binary_label": "1111111111111",
+    "rep_count": 13,
+    "segments": [
+      {
+        "start": 149,
+        "end": 185,
+        "label": "rep"
+      },
+      {
+        "start": 215,
+        "end": 238,
+        "label": "rep"
+      },
+      {
+        "start": 271,
+        "end": 294,
+        "label": "rep"
+      },
+      {
+        "start": 324,
+        "end": 349,
+        "label": "rep"
+      },
+      {
+        "start": 382,
+        "end": 406,
+        "label": "rep"
+      },
+      {
+        "start": 436,
+        "end": 461,
+        "label": "rep"
+      },
+      {
+        "start": 490,
+        "end": 514,
+        "label": "rep"
+      },
+      {
+        "start": 545,
+        "end": 574,
+        "label": "rep"
+      },
+      {
+        "start": 606,
+        "end": 627,
+        "label": "rep"
+      },
+      {
+        "start": 656,
+        "end": 681,
+        "label": "rep"
+      },
+      {
+        "start": 707,
+        "end": 729,
+        "label": "rep"
+      },
+      {
+        "start": 762,
+        "end": 785,
+        "label": "rep"
+      },
+      {
+        "start": 817,
+        "end": 841,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_front_m2_13_0.mp4",
+    "exercise": "deadlift",
+    "binary_label": "1111111111111",
+    "rep_count": 13,
+    "segments": [
+      {
+        "start": 68,
+        "end": 94,
+        "label": "rep"
+      },
+      {
+        "start": 120,
+        "end": 139,
+        "label": "rep"
+      },
+      {
+        "start": 165,
+        "end": 184,
+        "label": "rep"
+      },
+      {
+        "start": 210,
+        "end": 231,
+        "label": "rep"
+      },
+      {
+        "start": 253,
+        "end": 274,
+        "label": "rep"
+      },
+      {
+        "start": 297,
+        "end": 318,
+        "label": "rep"
+      },
+      {
+        "start": 338,
+        "end": 360,
+        "label": "rep"
+      },
+      {
+        "start": 381,
+        "end": 402,
+        "label": "rep"
+      },
+      {
+        "start": 422,
+        "end": 443,
+        "label": "rep"
+      },
+      {
+        "start": 463,
+        "end": 485,
+        "label": "rep"
+      },
+      {
+        "start": 507,
+        "end": 527,
+        "label": "rep"
+      },
+      {
+        "start": 546,
+        "end": 568,
+        "label": "rep"
+      },
+      {
+        "start": 590,
+        "end": 612,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_front_m3_10_0.mp4",
+    "exercise": "deadlift",
+    "binary_label": "1111111111",
+    "rep_count": 10,
+    "segments": [
+      {
+        "start": 85,
+        "end": 120,
+        "label": "rep"
+      },
+      {
+        "start": 156,
+        "end": 183,
+        "label": "rep"
+      },
+      {
+        "start": 214,
+        "end": 239,
+        "label": "rep"
+      },
+      {
+        "start": 272,
+        "end": 295,
+        "label": "rep"
+      },
+      {
+        "start": 326,
+        "end": 351,
+        "label": "rep"
+      },
+      {
+        "start": 379,
+        "end": 404,
+        "label": "rep"
+      },
+      {
+        "start": 434,
+        "end": 456,
+        "label": "rep"
+      },
+      {
+        "start": 490,
+        "end": 512,
+        "label": "rep"
+      },
+      {
+        "start": 542,
+        "end": 563,
+        "label": "rep"
+      },
+      {
+        "start": 594,
+        "end": 618,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_front_m4_10_2.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111110011111",
+    "rep_count": 10,
+    "segments": [
+      {
+        "start": 23,
+        "end": 52,
+        "label": "rep"
+      },
+      {
+        "start": 90,
+        "end": 113,
+        "label": "rep"
+      },
+      {
+        "start": 145,
+        "end": 166,
+        "label": "rep"
+      },
+      {
+        "start": 193,
+        "end": 217,
+        "label": "rep"
+      },
+      {
+        "start": 262,
+        "end": 284,
+        "label": "rep"
+      },
+      {
+        "start": 304,
+        "end": 321,
+        "label": "no-rep"
+      },
+      {
+        "start": 340,
+        "end": 356,
+        "label": "no-rep"
+      },
+      {
+        "start": 374,
+        "end": 391,
+        "label": "rep"
+      },
+      {
+        "start": 506,
+        "end": 532,
+        "label": "rep"
+      },
+      {
+        "start": 559,
+        "end": 589,
+        "label": "rep"
+      },
+      {
+        "start": 622,
+        "end": 646,
+        "label": "rep"
+      },
+      {
+        "start": 682,
+        "end": 712,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_front_w1_6_6.mp4",
+    "exercise": "deadlift",
+    "binary_label": "110001001011",
+    "rep_count": 6,
+    "segments": [
+      {
+        "start": 96,
+        "end": 146,
+        "label": "rep"
+      },
+      {
+        "start": 173,
+        "end": 194,
+        "label": "rep"
+      },
+      {
+        "start": 217,
+        "end": 239,
+        "label": "no-rep"
+      },
+      {
+        "start": 260,
+        "end": 280,
+        "label": "no-rep"
+      },
+      {
+        "start": 300,
+        "end": 319,
+        "label": "no-rep"
+      },
+      {
+        "start": 339,
+        "end": 359,
+        "label": "rep"
+      },
+      {
+        "start": 383,
+        "end": 403,
+        "label": "no-rep"
+      },
+      {
+        "start": 424,
+        "end": 443,
+        "label": "no-rep"
+      },
+      {
+        "start": 464,
+        "end": 487,
+        "label": "rep"
+      },
+      {
+        "start": 509,
+        "end": 528,
+        "label": "no-rep"
+      },
+      {
+        "start": 547,
+        "end": 569,
+        "label": "rep"
+      },
+      {
+        "start": 596,
+        "end": 621,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_front_w2_12_0.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 59,
+        "end": 85,
+        "label": "rep"
+      },
+      {
+        "start": 116,
+        "end": 141,
+        "label": "rep"
+      },
+      {
+        "start": 171,
+        "end": 195,
+        "label": "rep"
+      },
+      {
+        "start": 232,
+        "end": 263,
+        "label": "rep"
+      },
+      {
+        "start": 294,
+        "end": 322,
+        "label": "rep"
+      },
+      {
+        "start": 360,
+        "end": 384,
+        "label": "rep"
+      },
+      {
+        "start": 425,
+        "end": 451,
+        "label": "rep"
+      },
+      {
+        "start": 490,
+        "end": 518,
+        "label": "rep"
+      },
+      {
+        "start": 558,
+        "end": 584,
+        "label": "rep"
+      },
+      {
+        "start": 625,
+        "end": 653,
+        "label": "rep"
+      },
+      {
+        "start": 695,
+        "end": 721,
+        "label": "rep"
+      },
+      {
+        "start": 773,
+        "end": 800,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_front_w4_12_0.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 71,
+        "end": 100,
+        "label": "rep"
+      },
+      {
+        "start": 124,
+        "end": 149,
+        "label": "rep"
+      },
+      {
+        "start": 174,
+        "end": 197,
+        "label": "rep"
+      },
+      {
+        "start": 223,
+        "end": 247,
+        "label": "rep"
+      },
+      {
+        "start": 273,
+        "end": 298,
+        "label": "rep"
+      },
+      {
+        "start": 322,
+        "end": 347,
+        "label": "rep"
+      },
+      {
+        "start": 375,
+        "end": 398,
+        "label": "rep"
+      },
+      {
+        "start": 426,
+        "end": 451,
+        "label": "rep"
+      },
+      {
+        "start": 479,
+        "end": 501,
+        "label": "rep"
+      },
+      {
+        "start": 530,
+        "end": 554,
+        "label": "rep"
+      },
+      {
+        "start": 579,
+        "end": 603,
+        "label": "rep"
+      },
+      {
+        "start": 631,
+        "end": 655,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_side_m1_11_3.mp4",
+    "exercise": "deadlift",
+    "binary_label": "11111111111000",
+    "rep_count": 11,
+    "segments": [
+      {
+        "start": 102,
+        "end": 131,
+        "label": "rep"
+      },
+      {
+        "start": 174,
+        "end": 198,
+        "label": "rep"
+      },
+      {
+        "start": 228,
+        "end": 254,
+        "label": "rep"
+      },
+      {
+        "start": 277,
+        "end": 296,
+        "label": "rep"
+      },
+      {
+        "start": 329,
+        "end": 350,
+        "label": "rep"
+      },
+      {
+        "start": 379,
+        "end": 400,
+        "label": "rep"
+      },
+      {
+        "start": 431,
+        "end": 455,
+        "label": "rep"
+      },
+      {
+        "start": 484,
+        "end": 505,
+        "label": "rep"
+      },
+      {
+        "start": 538,
+        "end": 558,
+        "label": "rep"
+      },
+      {
+        "start": 592,
+        "end": 614,
+        "label": "rep"
+      },
+      {
+        "start": 647,
+        "end": 668,
+        "label": "rep"
+      },
+      {
+        "start": 709,
+        "end": 729,
+        "label": "no-rep"
+      },
+      {
+        "start": 768,
+        "end": 790,
+        "label": "no-rep"
+      },
+      {
+        "start": 813,
+        "end": 833,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_side_m2_9_3.mp4",
+    "exercise": "deadlift",
+    "binary_label": "000111111111",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 62,
+        "end": 85,
+        "label": "no-rep"
+      },
+      {
+        "start": 111,
+        "end": 133,
+        "label": "no-rep"
+      },
+      {
+        "start": 153,
+        "end": 175,
+        "label": "no-rep"
+      },
+      {
+        "start": 199,
+        "end": 221,
+        "label": "rep"
+      },
+      {
+        "start": 244,
+        "end": 264,
+        "label": "rep"
+      },
+      {
+        "start": 290,
+        "end": 308,
+        "label": "rep"
+      },
+      {
+        "start": 332,
+        "end": 352,
+        "label": "rep"
+      },
+      {
+        "start": 375,
+        "end": 396,
+        "label": "rep"
+      },
+      {
+        "start": 423,
+        "end": 436,
+        "label": "rep"
+      },
+      {
+        "start": 460,
+        "end": 479,
+        "label": "rep"
+      },
+      {
+        "start": 500,
+        "end": 520,
+        "label": "rep"
+      },
+      {
+        "start": 543,
+        "end": 566,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_side_m3_9_3.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111111111000",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 92,
+        "end": 118,
+        "label": "rep"
+      },
+      {
+        "start": 149,
+        "end": 171,
+        "label": "rep"
+      },
+      {
+        "start": 203,
+        "end": 229,
+        "label": "rep"
+      },
+      {
+        "start": 262,
+        "end": 285,
+        "label": "rep"
+      },
+      {
+        "start": 316,
+        "end": 339,
+        "label": "rep"
+      },
+      {
+        "start": 372,
+        "end": 395,
+        "label": "rep"
+      },
+      {
+        "start": 425,
+        "end": 450,
+        "label": "rep"
+      },
+      {
+        "start": 482,
+        "end": 505,
+        "label": "rep"
+      },
+      {
+        "start": 539,
+        "end": 561,
+        "label": "rep"
+      },
+      {
+        "start": 597,
+        "end": 624,
+        "label": "no-rep"
+      },
+      {
+        "start": 653,
+        "end": 679,
+        "label": "no-rep"
+      },
+      {
+        "start": 709,
+        "end": 732,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_side_m4_8_3.mp4",
+    "exercise": "deadlift",
+    "binary_label": "11111111000",
+    "rep_count": 8,
+    "segments": [
+      {
+        "start": 62,
+        "end": 85,
+        "label": "rep"
+      },
+      {
+        "start": 118,
+        "end": 138,
+        "label": "rep"
+      },
+      {
+        "start": 179,
+        "end": 195,
+        "label": "rep"
+      },
+      {
+        "start": 226,
+        "end": 246,
+        "label": "rep"
+      },
+      {
+        "start": 274,
+        "end": 297,
+        "label": "rep"
+      },
+      {
+        "start": 329,
+        "end": 348,
+        "label": "rep"
+      },
+      {
+        "start": 379,
+        "end": 401,
+        "label": "rep"
+      },
+      {
+        "start": 437,
+        "end": 458,
+        "label": "rep"
+      },
+      {
+        "start": 480,
+        "end": 498,
+        "label": "no-rep"
+      },
+      {
+        "start": 518,
+        "end": 536,
+        "label": "no-rep"
+      },
+      {
+        "start": 560,
+        "end": 577,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_side_w1_12_0.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 84,
+        "end": 111,
+        "label": "rep"
+      },
+      {
+        "start": 136,
+        "end": 158,
+        "label": "rep"
+      },
+      {
+        "start": 185,
+        "end": 207,
+        "label": "rep"
+      },
+      {
+        "start": 237,
+        "end": 259,
+        "label": "rep"
+      },
+      {
+        "start": 289,
+        "end": 308,
+        "label": "rep"
+      },
+      {
+        "start": 340,
+        "end": 365,
+        "label": "rep"
+      },
+      {
+        "start": 393,
+        "end": 418,
+        "label": "rep"
+      },
+      {
+        "start": 451,
+        "end": 470,
+        "label": "rep"
+      },
+      {
+        "start": 503,
+        "end": 531,
+        "label": "rep"
+      },
+      {
+        "start": 561,
+        "end": 585,
+        "label": "rep"
+      },
+      {
+        "start": 619,
+        "end": 641,
+        "label": "rep"
+      },
+      {
+        "start": 675,
+        "end": 698,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_side_w2_9_3.mp4",
+    "exercise": "deadlift",
+    "binary_label": "111000111111",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 88,
+        "end": 112,
+        "label": "rep"
+      },
+      {
+        "start": 140,
+        "end": 162,
+        "label": "rep"
+      },
+      {
+        "start": 195,
+        "end": 216,
+        "label": "rep"
+      },
+      {
+        "start": 254,
+        "end": 273,
+        "label": "no-rep"
+      },
+      {
+        "start": 300,
+        "end": 320,
+        "label": "no-rep"
+      },
+      {
+        "start": 349,
+        "end": 370,
+        "label": "no-rep"
+      },
+      {
+        "start": 394,
+        "end": 417,
+        "label": "rep"
+      },
+      {
+        "start": 451,
+        "end": 472,
+        "label": "rep"
+      },
+      {
+        "start": 505,
+        "end": 528,
+        "label": "rep"
+      },
+      {
+        "start": 560,
+        "end": 583,
+        "label": "rep"
+      },
+      {
+        "start": 617,
+        "end": 637,
+        "label": "rep"
+      },
+      {
+        "start": 673,
+        "end": 695,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "deadlift_side_w4_7_6.mp4",
+    "exercise": "deadlift",
+    "binary_label": "1001100100111",
+    "rep_count": 7,
+    "segments": [
+      {
+        "start": 64,
+        "end": 86,
+        "label": "rep"
+      },
+      {
+        "start": 118,
+        "end": 143,
+        "label": "no-rep"
+      },
+      {
+        "start": 169,
+        "end": 193,
+        "label": "no-rep"
+      },
+      {
+        "start": 221,
+        "end": 245,
+        "label": "rep"
+      },
+      {
+        "start": 273,
+        "end": 298,
+        "label": "rep"
+      },
+      {
+        "start": 328,
+        "end": 349,
+        "label": "no-rep"
+      },
+      {
+        "start": 379,
+        "end": 403,
+        "label": "no-rep"
+      },
+      {
+        "start": 434,
+        "end": 453,
+        "label": "rep"
+      },
+      {
+        "start": 481,
+        "end": 503,
+        "label": "no-rep"
+      },
+      {
+        "start": 526,
+        "end": 546,
+        "label": "no-rep"
+      },
+      {
+        "start": 578,
+        "end": 599,
+        "label": "rep"
+      },
+      {
+        "start": 630,
+        "end": 651,
+        "label": "rep"
+      },
+      {
+        "start": 679,
+        "end": 699,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_diag_m1_12_3.mp4",
+    "exercise": "double_unders",
+    "binary_label": "011111111111100",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 8,
+        "end": 26,
+        "label": "no-rep"
+      },
+      {
+        "start": 27,
+        "end": 44,
+        "label": "rep"
+      },
+      {
+        "start": 45,
+        "end": 60,
+        "label": "rep"
+      },
+      {
+        "start": 61,
+        "end": 78,
+        "label": "rep"
+      },
+      {
+        "start": 79,
+        "end": 94,
+        "label": "rep"
+      },
+      {
+        "start": 95,
+        "end": 111,
+        "label": "rep"
+      },
+      {
+        "start": 112,
+        "end": 127,
+        "label": "rep"
+      },
+      {
+        "start": 128,
+        "end": 145,
+        "label": "rep"
+      },
+      {
+        "start": 146,
+        "end": 162,
+        "label": "rep"
+      },
+      {
+        "start": 163,
+        "end": 178,
+        "label": "rep"
+      },
+      {
+        "start": 179,
+        "end": 194,
+        "label": "rep"
+      },
+      {
+        "start": 195,
+        "end": 213,
+        "label": "rep"
+      },
+      {
+        "start": 214,
+        "end": 228,
+        "label": "rep"
+      },
+      {
+        "start": 229,
+        "end": 245,
+        "label": "no-rep"
+      },
+      {
+        "start": 246,
+        "end": 262,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_diag_m2_8_7.mp4",
+    "exercise": "double_unders",
+    "binary_label": "000000111111110",
+    "rep_count": 8,
+    "segments": [
+      {
+        "start": 0,
+        "end": 40,
+        "label": "prep"
+      },
+      {
+        "start": 41,
+        "end": 55,
+        "label": "no-rep"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "label": "no-rep"
+      },
+      {
+        "start": 67,
+        "end": 75,
+        "label": "no-rep"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "label": "no-rep"
+      },
+      {
+        "start": 87,
+        "end": 98,
+        "label": "no-rep"
+      },
+      {
+        "start": 99,
+        "end": 110,
+        "label": "no-rep"
+      },
+      {
+        "start": 111,
+        "end": 128,
+        "label": "rep"
+      },
+      {
+        "start": 129,
+        "end": 145,
+        "label": "rep"
+      },
+      {
+        "start": 146,
+        "end": 163,
+        "label": "rep"
+      },
+      {
+        "start": 164,
+        "end": 178,
+        "label": "rep"
+      },
+      {
+        "start": 179,
+        "end": 196,
+        "label": "rep"
+      },
+      {
+        "start": 197,
+        "end": 213,
+        "label": "rep"
+      },
+      {
+        "start": 214,
+        "end": 230,
+        "label": "rep"
+      },
+      {
+        "start": 231,
+        "end": 247,
+        "label": "rep"
+      },
+      {
+        "start": 248,
+        "end": 264,
+        "label": "no-rep"
+      },
+      {
+        "start": 265,
+        "end": 367,
+        "label": "finish"
+      }
+    ],
+    "rep_windows": [
+      {
+        "start": 111,
+        "end": 128
+      },
+      {
+        "start": 129,
+        "end": 145
+      },
+      {
+        "start": 146,
+        "end": 163
+      },
+      {
+        "start": 164,
+        "end": 178
+      },
+      {
+        "start": 179,
+        "end": 196
+      },
+      {
+        "start": 197,
+        "end": 213
+      },
+      {
+        "start": 214,
+        "end": 230
+      },
+      {
+        "start": 231,
+        "end": 247
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_diag_m2_9_7.mp4",
+    "exercise": "double_unders",
+    "binary_label": "0000001111111110",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 37,
+        "end": 52,
+        "label": "no-rep"
+      },
+      {
+        "start": 53,
+        "end": 65,
+        "label": "no-rep"
+      },
+      {
+        "start": 66,
+        "end": 77,
+        "label": "no-rep"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "label": "no-rep"
+      },
+      {
+        "start": 89,
+        "end": 99,
+        "label": "no-rep"
+      },
+      {
+        "start": 100,
+        "end": 111,
+        "label": "no-rep"
+      },
+      {
+        "start": 112,
+        "end": 127,
+        "label": "rep"
+      },
+      {
+        "start": 128,
+        "end": 144,
+        "label": "rep"
+      },
+      {
+        "start": 145,
+        "end": 162,
+        "label": "rep"
+      },
+      {
+        "start": 163,
+        "end": 178,
+        "label": "rep"
+      },
+      {
+        "start": 179,
+        "end": 195,
+        "label": "rep"
+      },
+      {
+        "start": 196,
+        "end": 212,
+        "label": "rep"
+      },
+      {
+        "start": 213,
+        "end": 229,
+        "label": "rep"
+      },
+      {
+        "start": 230,
+        "end": 246,
+        "label": "rep"
+      },
+      {
+        "start": 247,
+        "end": 263,
+        "label": "rep"
+      },
+      {
+        "start": 264,
+        "end": 280,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_diag_m3_6_6.mp4",
+    "exercise": "double_unders",
+    "binary_label": "000000111111",
+    "rep_count": 6,
+    "segments": [
+      {
+        "start": 14,
+        "end": 30,
+        "label": "no-rep"
+      },
+      {
+        "start": 31,
+        "end": 45,
+        "label": "no-rep"
+      },
+      {
+        "start": 46,
+        "end": 59,
+        "label": "no-rep"
+      },
+      {
+        "start": 60,
+        "end": 73,
+        "label": "no-rep"
+      },
+      {
+        "start": 74,
+        "end": 88,
+        "label": "no-rep"
+      },
+      {
+        "start": 89,
+        "end": 104,
+        "label": "no-rep"
+      },
+      {
+        "start": 105,
+        "end": 121,
+        "label": "rep"
+      },
+      {
+        "start": 122,
+        "end": 139,
+        "label": "rep"
+      },
+      {
+        "start": 140,
+        "end": 155,
+        "label": "rep"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "label": "rep"
+      },
+      {
+        "start": 172,
+        "end": 187,
+        "label": "rep"
+      },
+      {
+        "start": 188,
+        "end": 204,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_diag_m4_14_3.mp4",
+    "exercise": "double_unders",
+    "binary_label": "00111111111111110",
+    "rep_count": 14,
+    "segments": [
+      {
+        "start": 28,
+        "end": 46,
+        "label": "no-rep"
+      },
+      {
+        "start": 47,
+        "end": 63,
+        "label": "no-rep"
+      },
+      {
+        "start": 64,
+        "end": 79,
+        "label": "rep"
+      },
+      {
+        "start": 80,
+        "end": 98,
+        "label": "rep"
+      },
+      {
+        "start": 99,
+        "end": 113,
+        "label": "rep"
+      },
+      {
+        "start": 114,
+        "end": 129,
+        "label": "rep"
+      },
+      {
+        "start": 130,
+        "end": 146,
+        "label": "rep"
+      },
+      {
+        "start": 147,
+        "end": 162,
+        "label": "rep"
+      },
+      {
+        "start": 163,
+        "end": 178,
+        "label": "rep"
+      },
+      {
+        "start": 179,
+        "end": 193,
+        "label": "rep"
+      },
+      {
+        "start": 194,
+        "end": 210,
+        "label": "rep"
+      },
+      {
+        "start": 211,
+        "end": 226,
+        "label": "rep"
+      },
+      {
+        "start": 227,
+        "end": 243,
+        "label": "rep"
+      },
+      {
+        "start": 244,
+        "end": 258,
+        "label": "rep"
+      },
+      {
+        "start": 259,
+        "end": 276,
+        "label": "rep"
+      },
+      {
+        "start": 277,
+        "end": 291,
+        "label": "rep"
+      },
+      {
+        "start": 292,
+        "end": 308,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_diag_w2_6_5.mp4",
+    "exercise": "double_unders",
+    "binary_label": "11001101100",
+    "rep_count": 6,
+    "segments": [
+      {
+        "start": 28,
+        "end": 53,
+        "label": "rep"
+      },
+      {
+        "start": 54,
+        "end": 72,
+        "label": "rep"
+      },
+      {
+        "start": 73,
+        "end": 88,
+        "label": "no-rep"
+      },
+      {
+        "start": 89,
+        "end": 104,
+        "label": "no-rep"
+      },
+      {
+        "start": 105,
+        "end": 120,
+        "label": "rep"
+      },
+      {
+        "start": 121,
+        "end": 137,
+        "label": "rep"
+      },
+      {
+        "start": 138,
+        "end": 152,
+        "label": "no-rep"
+      },
+      {
+        "start": 153,
+        "end": 169,
+        "label": "rep"
+      },
+      {
+        "start": 170,
+        "end": 186,
+        "label": "rep"
+      },
+      {
+        "start": 187,
+        "end": 202,
+        "label": "no-rep"
+      },
+      {
+        "start": 203,
+        "end": 218,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_diag_w3_7_4.mp4",
+    "exercise": "double_unders",
+    "binary_label": "00011111110",
+    "rep_count": 7,
+    "segments": [
+      {
+        "start": 0,
+        "end": 14,
+        "label": "no-rep"
+      },
+      {
+        "start": 15,
+        "end": 28,
+        "label": "no-rep"
+      },
+      {
+        "start": 29,
+        "end": 42,
+        "label": "no-rep"
+      },
+      {
+        "start": 43,
+        "end": 58,
+        "label": "rep"
+      },
+      {
+        "start": 59,
+        "end": 75,
+        "label": "rep"
+      },
+      {
+        "start": 76,
+        "end": 92,
+        "label": "rep"
+      },
+      {
+        "start": 93,
+        "end": 109,
+        "label": "rep"
+      },
+      {
+        "start": 110,
+        "end": 126,
+        "label": "rep"
+      },
+      {
+        "start": 127,
+        "end": 143,
+        "label": "rep"
+      },
+      {
+        "start": 144,
+        "end": 160,
+        "label": "rep"
+      },
+      {
+        "start": 161,
+        "end": 176,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_diag_w4_15_10.mp4",
+    "exercise": "double_unders",
+    "binary_label": "0000111111111111000011001",
+    "rep_count": 16,
+    "segments": [
+      {
+        "start": 9,
+        "end": 23,
+        "label": "no-rep"
+      },
+      {
+        "start": 24,
+        "end": 38,
+        "label": "no-rep"
+      },
+      {
+        "start": 39,
+        "end": 53,
+        "label": "no-rep"
+      },
+      {
+        "start": 54,
+        "end": 70,
+        "label": "rep"
+      },
+      {
+        "start": 71,
+        "end": 87,
+        "label": "rep"
+      },
+      {
+        "start": 88,
+        "end": 104,
+        "label": "rep"
+      },
+      {
+        "start": 105,
+        "end": 122,
+        "label": "rep"
+      },
+      {
+        "start": 123,
+        "end": 139,
+        "label": "rep"
+      },
+      {
+        "start": 140,
+        "end": 156,
+        "label": "rep"
+      },
+      {
+        "start": 157,
+        "end": 173,
+        "label": "rep"
+      },
+      {
+        "start": 174,
+        "end": 189,
+        "label": "rep"
+      },
+      {
+        "start": 190,
+        "end": 208,
+        "label": "rep"
+      },
+      {
+        "start": 209,
+        "end": 224,
+        "label": "rep"
+      },
+      {
+        "start": 225,
+        "end": 241,
+        "label": "rep"
+      },
+      {
+        "start": 242,
+        "end": 259,
+        "label": "rep"
+      },
+      {
+        "start": 260,
+        "end": 276,
+        "label": "no-rep"
+      },
+      {
+        "start": 277,
+        "end": 291,
+        "label": "no-rep"
+      },
+      {
+        "start": 292,
+        "end": 307,
+        "label": "no-rep"
+      },
+      {
+        "start": 308,
+        "end": 323,
+        "label": "no-rep"
+      },
+      {
+        "start": 324,
+        "end": 340,
+        "label": "rep"
+      },
+      {
+        "start": 341,
+        "end": 357,
+        "label": "rep"
+      },
+      {
+        "start": 358,
+        "end": 376,
+        "label": "no-rep"
+      },
+      {
+        "start": 377,
+        "end": 390,
+        "label": "no-rep"
+      },
+      {
+        "start": 391,
+        "end": 406,
+        "label": "rep"
+      },
+      {
+        "start": 407,
+        "end": 424,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_front_m1_9_1.mp4",
+    "exercise": "double_unders",
+    "binary_label": "0111111111",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 20,
+        "end": 37,
+        "label": "no-rep"
+      },
+      {
+        "start": 38,
+        "end": 56,
+        "label": "rep"
+      },
+      {
+        "start": 57,
+        "end": 73,
+        "label": "rep"
+      },
+      {
+        "start": 74,
+        "end": 88,
+        "label": "rep"
+      },
+      {
+        "start": 89,
+        "end": 106,
+        "label": "rep"
+      },
+      {
+        "start": 107,
+        "end": 123,
+        "label": "rep"
+      },
+      {
+        "start": 124,
+        "end": 138,
+        "label": "rep"
+      },
+      {
+        "start": 139,
+        "end": 156,
+        "label": "rep"
+      },
+      {
+        "start": 157,
+        "end": 172,
+        "label": "rep"
+      },
+      {
+        "start": 173,
+        "end": 187,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_front_m2_12_2.mp4",
+    "exercise": "double_unders",
+    "binary_label": "01111111111110",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 25,
+        "end": 39,
+        "label": "no-rep"
+      },
+      {
+        "start": 40,
+        "end": 56,
+        "label": "rep"
+      },
+      {
+        "start": 57,
+        "end": 72,
+        "label": "rep"
+      },
+      {
+        "start": 73,
+        "end": 87,
+        "label": "rep"
+      },
+      {
+        "start": 88,
+        "end": 106,
+        "label": "rep"
+      },
+      {
+        "start": 107,
+        "end": 121,
+        "label": "rep"
+      },
+      {
+        "start": 122,
+        "end": 138,
+        "label": "rep"
+      },
+      {
+        "start": 139,
+        "end": 154,
+        "label": "rep"
+      },
+      {
+        "start": 155,
+        "end": 169,
+        "label": "rep"
+      },
+      {
+        "start": 170,
+        "end": 186,
+        "label": "rep"
+      },
+      {
+        "start": 187,
+        "end": 201,
+        "label": "rep"
+      },
+      {
+        "start": 202,
+        "end": 218,
+        "label": "rep"
+      },
+      {
+        "start": 219,
+        "end": 233,
+        "label": "rep"
+      },
+      {
+        "start": 234,
+        "end": 251,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_front_m3_12_2.mp4",
+    "exercise": "double_unders",
+    "binary_label": "01111111111110",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 34,
+        "end": 51,
+        "label": "no-rep"
+      },
+      {
+        "start": 52,
+        "end": 69,
+        "label": "rep"
+      },
+      {
+        "start": 70,
+        "end": 86,
+        "label": "rep"
+      },
+      {
+        "start": 87,
+        "end": 102,
+        "label": "rep"
+      },
+      {
+        "start": 103,
+        "end": 118,
+        "label": "rep"
+      },
+      {
+        "start": 119,
+        "end": 133,
+        "label": "rep"
+      },
+      {
+        "start": 134,
+        "end": 150,
+        "label": "rep"
+      },
+      {
+        "start": 151,
+        "end": 166,
+        "label": "rep"
+      },
+      {
+        "start": 167,
+        "end": 182,
+        "label": "rep"
+      },
+      {
+        "start": 183,
+        "end": 198,
+        "label": "rep"
+      },
+      {
+        "start": 199,
+        "end": 215,
+        "label": "rep"
+      },
+      {
+        "start": 216,
+        "end": 229,
+        "label": "rep"
+      },
+      {
+        "start": 230,
+        "end": 245,
+        "label": "rep"
+      },
+      {
+        "start": 246,
+        "end": 262,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_front_m4_14_2.mp4",
+    "exercise": "double_unders",
+    "binary_label": "0111111111111110",
+    "rep_count": 14,
+    "segments": [
+      {
+        "start": 35,
+        "end": 55,
+        "label": "no-rep"
+      },
+      {
+        "start": 56,
+        "end": 72,
+        "label": "rep"
+      },
+      {
+        "start": 73,
+        "end": 88,
+        "label": "rep"
+      },
+      {
+        "start": 89,
+        "end": 105,
+        "label": "rep"
+      },
+      {
+        "start": 106,
+        "end": 121,
+        "label": "rep"
+      },
+      {
+        "start": 122,
+        "end": 138,
+        "label": "rep"
+      },
+      {
+        "start": 139,
+        "end": 154,
+        "label": "rep"
+      },
+      {
+        "start": 155,
+        "end": 171,
+        "label": "rep"
+      },
+      {
+        "start": 172,
+        "end": 187,
+        "label": "rep"
+      },
+      {
+        "start": 188,
+        "end": 203,
+        "label": "rep"
+      },
+      {
+        "start": 204,
+        "end": 220,
+        "label": "rep"
+      },
+      {
+        "start": 221,
+        "end": 238,
+        "label": "rep"
+      },
+      {
+        "start": 239,
+        "end": 254,
+        "label": "rep"
+      },
+      {
+        "start": 255,
+        "end": 272,
+        "label": "rep"
+      },
+      {
+        "start": 273,
+        "end": 288,
+        "label": "rep"
+      },
+      {
+        "start": 289,
+        "end": 303,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_front_w2_13_1.mp4",
+    "exercise": "double_unders",
+    "binary_label": "11111111111110",
+    "rep_count": 13,
+    "segments": [
+      {
+        "start": 24,
+        "end": 42,
+        "label": "rep"
+      },
+      {
+        "start": 43,
+        "end": 58,
+        "label": "rep"
+      },
+      {
+        "start": 59,
+        "end": 74,
+        "label": "rep"
+      },
+      {
+        "start": 75,
+        "end": 89,
+        "label": "rep"
+      },
+      {
+        "start": 90,
+        "end": 106,
+        "label": "rep"
+      },
+      {
+        "start": 107,
+        "end": 122,
+        "label": "rep"
+      },
+      {
+        "start": 123,
+        "end": 138,
+        "label": "rep"
+      },
+      {
+        "start": 139,
+        "end": 153,
+        "label": "rep"
+      },
+      {
+        "start": 154,
+        "end": 169,
+        "label": "rep"
+      },
+      {
+        "start": 170,
+        "end": 185,
+        "label": "rep"
+      },
+      {
+        "start": 186,
+        "end": 201,
+        "label": "rep"
+      },
+      {
+        "start": 202,
+        "end": 216,
+        "label": "rep"
+      },
+      {
+        "start": 217,
+        "end": 233,
+        "label": "rep"
+      },
+      {
+        "start": 234,
+        "end": 247,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_front_w3_7_8.mp4",
+    "exercise": "double_unders",
+    "binary_label": "000111100001110",
+    "rep_count": 7,
+    "segments": [
+      {
+        "start": 13,
+        "end": 25,
+        "label": "no-rep"
+      },
+      {
+        "start": 26,
+        "end": 38,
+        "label": "no-rep"
+      },
+      {
+        "start": 39,
+        "end": 53,
+        "label": "no-rep"
+      },
+      {
+        "start": 54,
+        "end": 71,
+        "label": "rep"
+      },
+      {
+        "start": 72,
+        "end": 88,
+        "label": "rep"
+      },
+      {
+        "start": 89,
+        "end": 105,
+        "label": "rep"
+      },
+      {
+        "start": 106,
+        "end": 123,
+        "label": "rep"
+      },
+      {
+        "start": 124,
+        "end": 141,
+        "label": "no-rep"
+      },
+      {
+        "start": 142,
+        "end": 154,
+        "label": "no-rep"
+      },
+      {
+        "start": 155,
+        "end": 167,
+        "label": "no-rep"
+      },
+      {
+        "start": 168,
+        "end": 180,
+        "label": "no-rep"
+      },
+      {
+        "start": 181,
+        "end": 198,
+        "label": "rep"
+      },
+      {
+        "start": 199,
+        "end": 215,
+        "label": "rep"
+      },
+      {
+        "start": 216,
+        "end": 234,
+        "label": "rep"
+      },
+      {
+        "start": 235,
+        "end": 251,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_front_w4_12_3.mp4",
+    "exercise": "double_unders",
+    "binary_label": "011111111111001",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 27,
+        "end": 52,
+        "label": "no-rep"
+      },
+      {
+        "start": 53,
+        "end": 69,
+        "label": "rep"
+      },
+      {
+        "start": 70,
+        "end": 86,
+        "label": "rep"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "rep"
+      },
+      {
+        "start": 105,
+        "end": 119,
+        "label": "rep"
+      },
+      {
+        "start": 120,
+        "end": 136,
+        "label": "rep"
+      },
+      {
+        "start": 137,
+        "end": 154,
+        "label": "rep"
+      },
+      {
+        "start": 155,
+        "end": 172,
+        "label": "rep"
+      },
+      {
+        "start": 173,
+        "end": 188,
+        "label": "rep"
+      },
+      {
+        "start": 189,
+        "end": 205,
+        "label": "rep"
+      },
+      {
+        "start": 206,
+        "end": 221,
+        "label": "rep"
+      },
+      {
+        "start": 222,
+        "end": 240,
+        "label": "rep"
+      },
+      {
+        "start": 241,
+        "end": 257,
+        "label": "no-rep"
+      },
+      {
+        "start": 258,
+        "end": 272,
+        "label": "no-rep"
+      },
+      {
+        "start": 273,
+        "end": 289,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_side_m1_13_2.mp4",
+    "exercise": "double_unders",
+    "binary_label": "011111111111110",
+    "rep_count": 13,
+    "segments": [
+      {
+        "start": 17,
+        "end": 35,
+        "label": "no-rep"
+      },
+      {
+        "start": 36,
+        "end": 54,
+        "label": "rep"
+      },
+      {
+        "start": 55,
+        "end": 71,
+        "label": "rep"
+      },
+      {
+        "start": 72,
+        "end": 89,
+        "label": "rep"
+      },
+      {
+        "start": 90,
+        "end": 105,
+        "label": "rep"
+      },
+      {
+        "start": 106,
+        "end": 121,
+        "label": "rep"
+      },
+      {
+        "start": 122,
+        "end": 139,
+        "label": "rep"
+      },
+      {
+        "start": 140,
+        "end": 158,
+        "label": "rep"
+      },
+      {
+        "start": 159,
+        "end": 174,
+        "label": "rep"
+      },
+      {
+        "start": 175,
+        "end": 190,
+        "label": "rep"
+      },
+      {
+        "start": 191,
+        "end": 207,
+        "label": "rep"
+      },
+      {
+        "start": 208,
+        "end": 223,
+        "label": "rep"
+      },
+      {
+        "start": 224,
+        "end": 241,
+        "label": "rep"
+      },
+      {
+        "start": 242,
+        "end": 258,
+        "label": "rep"
+      },
+      {
+        "start": 259,
+        "end": 275,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_side_m2_17_2.mp4",
+    "exercise": "double_unders",
+    "binary_label": "0111111111111111101",
+    "rep_count": 17,
+    "segments": [
+      {
+        "start": 18,
+        "end": 32,
+        "label": "no-rep"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "label": "rep"
+      },
+      {
+        "start": 52,
+        "end": 67,
+        "label": "rep"
+      },
+      {
+        "start": 68,
+        "end": 86,
+        "label": "rep"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "label": "rep"
+      },
+      {
+        "start": 105,
+        "end": 122,
+        "label": "rep"
+      },
+      {
+        "start": 123,
+        "end": 139,
+        "label": "rep"
+      },
+      {
+        "start": 140,
+        "end": 157,
+        "label": "rep"
+      },
+      {
+        "start": 158,
+        "end": 175,
+        "label": "rep"
+      },
+      {
+        "start": 176,
+        "end": 191,
+        "label": "rep"
+      },
+      {
+        "start": 192,
+        "end": 209,
+        "label": "rep"
+      },
+      {
+        "start": 210,
+        "end": 226,
+        "label": "rep"
+      },
+      {
+        "start": 227,
+        "end": 245,
+        "label": "rep"
+      },
+      {
+        "start": 246,
+        "end": 262,
+        "label": "rep"
+      },
+      {
+        "start": 263,
+        "end": 279,
+        "label": "rep"
+      },
+      {
+        "start": 280,
+        "end": 297,
+        "label": "rep"
+      },
+      {
+        "start": 298,
+        "end": 313,
+        "label": "rep"
+      },
+      {
+        "start": 314,
+        "end": 329,
+        "label": "no-rep"
+      },
+      {
+        "start": 330,
+        "end": 345,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_side_m3_15_4.mp4",
+    "exercise": "double_unders",
+    "binary_label": "0111101111100111111",
+    "rep_count": 15,
+    "segments": [
+      {
+        "start": 19,
+        "end": 40,
+        "label": "no-rep"
+      },
+      {
+        "start": 41,
+        "end": 58,
+        "label": "rep"
+      },
+      {
+        "start": 59,
+        "end": 74,
+        "label": "rep"
+      },
+      {
+        "start": 75,
+        "end": 91,
+        "label": "rep"
+      },
+      {
+        "start": 92,
+        "end": 108,
+        "label": "rep"
+      },
+      {
+        "start": 109,
+        "end": 125,
+        "label": "no-rep"
+      },
+      {
+        "start": 126,
+        "end": 140,
+        "label": "rep"
+      },
+      {
+        "start": 141,
+        "end": 157,
+        "label": "rep"
+      },
+      {
+        "start": 158,
+        "end": 174,
+        "label": "rep"
+      },
+      {
+        "start": 175,
+        "end": 191,
+        "label": "rep"
+      },
+      {
+        "start": 192,
+        "end": 207,
+        "label": "rep"
+      },
+      {
+        "start": 208,
+        "end": 224,
+        "label": "no-rep"
+      },
+      {
+        "start": 225,
+        "end": 244,
+        "label": "no-rep"
+      },
+      {
+        "start": 245,
+        "end": 258,
+        "label": "rep"
+      },
+      {
+        "start": 259,
+        "end": 277,
+        "label": "rep"
+      },
+      {
+        "start": 278,
+        "end": 292,
+        "label": "rep"
+      },
+      {
+        "start": 293,
+        "end": 308,
+        "label": "rep"
+      },
+      {
+        "start": 309,
+        "end": 326,
+        "label": "rep"
+      },
+      {
+        "start": 327,
+        "end": 341,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_side_m4_11_7.mp4",
+    "exercise": "double_unders",
+    "binary_label": "011111111000001110",
+    "rep_count": 11,
+    "segments": [
+      {
+        "start": 20,
+        "end": 37,
+        "label": "no-rep"
+      },
+      {
+        "start": 38,
+        "end": 55,
+        "label": "rep"
+      },
+      {
+        "start": 56,
+        "end": 71,
+        "label": "rep"
+      },
+      {
+        "start": 72,
+        "end": 86,
+        "label": "rep"
+      },
+      {
+        "start": 87,
+        "end": 103,
+        "label": "rep"
+      },
+      {
+        "start": 104,
+        "end": 119,
+        "label": "rep"
+      },
+      {
+        "start": 120,
+        "end": 134,
+        "label": "rep"
+      },
+      {
+        "start": 135,
+        "end": 151,
+        "label": "rep"
+      },
+      {
+        "start": 152,
+        "end": 168,
+        "label": "rep"
+      },
+      {
+        "start": 169,
+        "end": 186,
+        "label": "no-rep"
+      },
+      {
+        "start": 187,
+        "end": 201,
+        "label": "no-rep"
+      },
+      {
+        "start": 202,
+        "end": 215,
+        "label": "no-rep"
+      },
+      {
+        "start": 216,
+        "end": 232,
+        "label": "no-rep"
+      },
+      {
+        "start": 302,
+        "end": 317,
+        "label": "no-rep"
+      },
+      {
+        "start": 318,
+        "end": 333,
+        "label": "rep"
+      },
+      {
+        "start": 334,
+        "end": 349,
+        "label": "rep"
+      },
+      {
+        "start": 350,
+        "end": 365,
+        "label": "rep"
+      },
+      {
+        "start": 366,
+        "end": 382,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_side_w2_11_3.mp4",
+    "exercise": "double_unders",
+    "binary_label": "11111110011110",
+    "rep_count": 11,
+    "segments": [
+      {
+        "start": 11,
+        "end": 37,
+        "label": "rep"
+      },
+      {
+        "start": 38,
+        "end": 53,
+        "label": "rep"
+      },
+      {
+        "start": 54,
+        "end": 68,
+        "label": "rep"
+      },
+      {
+        "start": 69,
+        "end": 83,
+        "label": "rep"
+      },
+      {
+        "start": 84,
+        "end": 98,
+        "label": "rep"
+      },
+      {
+        "start": 99,
+        "end": 114,
+        "label": "rep"
+      },
+      {
+        "start": 115,
+        "end": 129,
+        "label": "rep"
+      },
+      {
+        "start": 130,
+        "end": 145,
+        "label": "no-rep"
+      },
+      {
+        "start": 146,
+        "end": 159,
+        "label": "no-rep"
+      },
+      {
+        "start": 160,
+        "end": 174,
+        "label": "rep"
+      },
+      {
+        "start": 175,
+        "end": 190,
+        "label": "rep"
+      },
+      {
+        "start": 191,
+        "end": 206,
+        "label": "rep"
+      },
+      {
+        "start": 207,
+        "end": 221,
+        "label": "rep"
+      },
+      {
+        "start": 222,
+        "end": 236,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_side_w3_9_12.mp4",
+    "exercise": "double_unders",
+    "binary_label": "000001110001110001110",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 15,
+        "end": 27,
+        "label": "no-rep"
+      },
+      {
+        "start": 28,
+        "end": 41,
+        "label": "no-rep"
+      },
+      {
+        "start": 42,
+        "end": 55,
+        "label": "no-rep"
+      },
+      {
+        "start": 56,
+        "end": 68,
+        "label": "no-rep"
+      },
+      {
+        "start": 69,
+        "end": 84,
+        "label": "no-rep"
+      },
+      {
+        "start": 85,
+        "end": 101,
+        "label": "rep"
+      },
+      {
+        "start": 102,
+        "end": 119,
+        "label": "rep"
+      },
+      {
+        "start": 120,
+        "end": 137,
+        "label": "rep"
+      },
+      {
+        "start": 138,
+        "end": 154,
+        "label": "no-rep"
+      },
+      {
+        "start": 155,
+        "end": 169,
+        "label": "no-rep"
+      },
+      {
+        "start": 170,
+        "end": 183,
+        "label": "no-rep"
+      },
+      {
+        "start": 184,
+        "end": 200,
+        "label": "rep"
+      },
+      {
+        "start": 201,
+        "end": 218,
+        "label": "rep"
+      },
+      {
+        "start": 219,
+        "end": 235,
+        "label": "rep"
+      },
+      {
+        "start": 236,
+        "end": 252,
+        "label": "no-rep"
+      },
+      {
+        "start": 253,
+        "end": 268,
+        "label": "no-rep"
+      },
+      {
+        "start": 269,
+        "end": 283,
+        "label": "no-rep"
+      },
+      {
+        "start": 284,
+        "end": 298,
+        "label": "rep"
+      },
+      {
+        "start": 299,
+        "end": 316,
+        "label": "rep"
+      },
+      {
+        "start": 317,
+        "end": 334,
+        "label": "rep"
+      },
+      {
+        "start": 335,
+        "end": 353,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "double-unders_side_w4_15_10.mp4",
+    "exercise": "double_unders",
+    "binary_label": "0001111111111110001001100",
+    "rep_count": 15,
+    "segments": [
+      {
+        "start": 56,
+        "end": 74,
+        "label": "no-rep"
+      },
+      {
+        "start": 75,
+        "end": 90,
+        "label": "no-rep"
+      },
+      {
+        "start": 91,
+        "end": 105,
+        "label": "no-rep"
+      },
+      {
+        "start": 106,
+        "end": 122,
+        "label": "rep"
+      },
+      {
+        "start": 123,
+        "end": 140,
+        "label": "rep"
+      },
+      {
+        "start": 141,
+        "end": 157,
+        "label": "rep"
+      },
+      {
+        "start": 158,
+        "end": 174,
+        "label": "rep"
+      },
+      {
+        "start": 175,
+        "end": 191,
+        "label": "rep"
+      },
+      {
+        "start": 192,
+        "end": 207,
+        "label": "rep"
+      },
+      {
+        "start": 208,
+        "end": 225,
+        "label": "rep"
+      },
+      {
+        "start": 226,
+        "end": 242,
+        "label": "rep"
+      },
+      {
+        "start": 243,
+        "end": 259,
+        "label": "rep"
+      },
+      {
+        "start": 260,
+        "end": 276,
+        "label": "rep"
+      },
+      {
+        "start": 277,
+        "end": 293,
+        "label": "rep"
+      },
+      {
+        "start": 294,
+        "end": 310,
+        "label": "rep"
+      },
+      {
+        "start": 311,
+        "end": 327,
+        "label": "no-rep"
+      },
+      {
+        "start": 328,
+        "end": 342,
+        "label": "no-rep"
+      },
+      {
+        "start": 343,
+        "end": 356,
+        "label": "no-rep"
+      },
+      {
+        "start": 357,
+        "end": 374,
+        "label": "rep"
+      },
+      {
+        "start": 375,
+        "end": 390,
+        "label": "no-rep"
+      },
+      {
+        "start": 391,
+        "end": 406,
+        "label": "no-rep"
+      },
+      {
+        "start": 407,
+        "end": 423,
+        "label": "rep"
+      },
+      {
+        "start": 424,
+        "end": 440,
+        "label": "rep"
+      },
+      {
+        "start": 441,
+        "end": 458,
+        "label": "no-rep"
+      },
+      {
+        "start": 459,
+        "end": 475,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_diag_m1_6_7.mp4",
+    "exercise": "squat",
+    "binary_label": "1111110000000",
+    "rep_count": 6,
+    "segments": [
+      {
+        "start": 9,
+        "end": 60,
+        "label": "rep"
+      },
+      {
+        "start": 61,
+        "end": 105,
+        "label": "rep"
+      },
+      {
+        "start": 106,
+        "end": 150,
+        "label": "rep"
+      },
+      {
+        "start": 151,
+        "end": 192,
+        "label": "rep"
+      },
+      {
+        "start": 193,
+        "end": 240,
+        "label": "rep"
+      },
+      {
+        "start": 241,
+        "end": 315,
+        "label": "rep"
+      },
+      {
+        "start": 316,
+        "end": 360,
+        "label": "no-rep"
+      },
+      {
+        "start": 361,
+        "end": 405,
+        "label": "no-rep"
+      },
+      {
+        "start": 406,
+        "end": 447,
+        "label": "no-rep"
+      },
+      {
+        "start": 448,
+        "end": 502,
+        "label": "no-rep"
+      },
+      {
+        "start": 503,
+        "end": 550,
+        "label": "no-rep"
+      },
+      {
+        "start": 551,
+        "end": 602,
+        "label": "no-rep"
+      },
+      {
+        "start": 603,
+        "end": 652,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_diag_m2_8_6.mp4",
+    "exercise": "squat",
+    "binary_label": "10101110100011",
+    "rep_count": 8,
+    "segments": [
+      {
+        "start": 51,
+        "end": 104,
+        "label": "rep"
+      },
+      {
+        "start": 105,
+        "end": 143,
+        "label": "no-rep"
+      },
+      {
+        "start": 144,
+        "end": 186,
+        "label": "rep"
+      },
+      {
+        "start": 187,
+        "end": 228,
+        "label": "no-rep"
+      },
+      {
+        "start": 229,
+        "end": 274,
+        "label": "rep"
+      },
+      {
+        "start": 275,
+        "end": 320,
+        "label": "rep"
+      },
+      {
+        "start": 321,
+        "end": 367,
+        "label": "rep"
+      },
+      {
+        "start": 368,
+        "end": 406,
+        "label": "no-rep"
+      },
+      {
+        "start": 407,
+        "end": 452,
+        "label": "rep"
+      },
+      {
+        "start": 453,
+        "end": 503,
+        "label": "no-rep"
+      },
+      {
+        "start": 504,
+        "end": 546,
+        "label": "no-rep"
+      },
+      {
+        "start": 547,
+        "end": 594,
+        "label": "no-rep"
+      },
+      {
+        "start": 595,
+        "end": 648,
+        "label": "rep"
+      },
+      {
+        "start": 649,
+        "end": 692,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_diag_m3_12_0.mp4",
+    "exercise": "squat",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 18,
+        "end": 65,
+        "label": "rep"
+      },
+      {
+        "start": 66,
+        "end": 104,
+        "label": "rep"
+      },
+      {
+        "start": 105,
+        "end": 155,
+        "label": "rep"
+      },
+      {
+        "start": 156,
+        "end": 197,
+        "label": "rep"
+      },
+      {
+        "start": 198,
+        "end": 244,
+        "label": "rep"
+      },
+      {
+        "start": 245,
+        "end": 289,
+        "label": "rep"
+      },
+      {
+        "start": 290,
+        "end": 332,
+        "label": "rep"
+      },
+      {
+        "start": 333,
+        "end": 376,
+        "label": "rep"
+      },
+      {
+        "start": 377,
+        "end": 418,
+        "label": "rep"
+      },
+      {
+        "start": 419,
+        "end": 463,
+        "label": "rep"
+      },
+      {
+        "start": 464,
+        "end": 505,
+        "label": "rep"
+      },
+      {
+        "start": 506,
+        "end": 546,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_diag_m4_5_7.mp4",
+    "exercise": "squat",
+    "binary_label": "010001111000",
+    "rep_count": 5,
+    "segments": [
+      {
+        "start": 0,
+        "end": 24,
+        "label": "no-rep"
+      },
+      {
+        "start": 25,
+        "end": 62,
+        "label": "rep"
+      },
+      {
+        "start": 63,
+        "end": 108,
+        "label": "no-rep"
+      },
+      {
+        "start": 109,
+        "end": 149,
+        "label": "no-rep"
+      },
+      {
+        "start": 150,
+        "end": 187,
+        "label": "no-rep"
+      },
+      {
+        "start": 188,
+        "end": 226,
+        "label": "rep"
+      },
+      {
+        "start": 227,
+        "end": 266,
+        "label": "rep"
+      },
+      {
+        "start": 267,
+        "end": 322,
+        "label": "rep"
+      },
+      {
+        "start": 323,
+        "end": 406,
+        "label": "rep"
+      },
+      {
+        "start": 407,
+        "end": 447,
+        "label": "no-rep"
+      },
+      {
+        "start": 448,
+        "end": 486,
+        "label": "no-rep"
+      },
+      {
+        "start": 487,
+        "end": 530,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_diag_w1_9_3.mp4",
+    "exercise": "squat",
+    "binary_label": "111110001111",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 21,
+        "end": 64,
+        "label": "rep"
+      },
+      {
+        "start": 65,
+        "end": 103,
+        "label": "rep"
+      },
+      {
+        "start": 104,
+        "end": 142,
+        "label": "rep"
+      },
+      {
+        "start": 143,
+        "end": 185,
+        "label": "rep"
+      },
+      {
+        "start": 186,
+        "end": 224,
+        "label": "rep"
+      },
+      {
+        "start": 225,
+        "end": 265,
+        "label": "no-rep"
+      },
+      {
+        "start": 266,
+        "end": 302,
+        "label": "no-rep"
+      },
+      {
+        "start": 303,
+        "end": 341,
+        "label": "no-rep"
+      },
+      {
+        "start": 342,
+        "end": 382,
+        "label": "rep"
+      },
+      {
+        "start": 383,
+        "end": 424,
+        "label": "rep"
+      },
+      {
+        "start": 425,
+        "end": 465,
+        "label": "rep"
+      },
+      {
+        "start": 466,
+        "end": 507,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_diag_w2_5_7.mp4",
+    "exercise": "squat",
+    "binary_label": "111110000000",
+    "rep_count": 5,
+    "segments": [
+      {
+        "start": 22,
+        "end": 74,
+        "label": "rep"
+      },
+      {
+        "start": 75,
+        "end": 120,
+        "label": "rep"
+      },
+      {
+        "start": 121,
+        "end": 162,
+        "label": "rep"
+      },
+      {
+        "start": 163,
+        "end": 205,
+        "label": "rep"
+      },
+      {
+        "start": 206,
+        "end": 248,
+        "label": "rep"
+      },
+      {
+        "start": 249,
+        "end": 287,
+        "label": "no-rep"
+      },
+      {
+        "start": 288,
+        "end": 323,
+        "label": "no-rep"
+      },
+      {
+        "start": 324,
+        "end": 360,
+        "label": "no-rep"
+      },
+      {
+        "start": 361,
+        "end": 396,
+        "label": "no-rep"
+      },
+      {
+        "start": 397,
+        "end": 434,
+        "label": "no-rep"
+      },
+      {
+        "start": 435,
+        "end": 471,
+        "label": "no-rep"
+      },
+      {
+        "start": 472,
+        "end": 511,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_diag_w4_10_3.mp4",
+    "exercise": "squat",
+    "binary_label": "1110101110111",
+    "rep_count": 10,
+    "segments": [
+      {
+        "start": 6,
+        "end": 55,
+        "label": "rep"
+      },
+      {
+        "start": 56,
+        "end": 100,
+        "label": "rep"
+      },
+      {
+        "start": 101,
+        "end": 151,
+        "label": "rep"
+      },
+      {
+        "start": 152,
+        "end": 195,
+        "label": "no-rep"
+      },
+      {
+        "start": 196,
+        "end": 245,
+        "label": "rep"
+      },
+      {
+        "start": 246,
+        "end": 292,
+        "label": "no-rep"
+      },
+      {
+        "start": 293,
+        "end": 341,
+        "label": "rep"
+      },
+      {
+        "start": 342,
+        "end": 389,
+        "label": "rep"
+      },
+      {
+        "start": 390,
+        "end": 437,
+        "label": "rep"
+      },
+      {
+        "start": 438,
+        "end": 481,
+        "label": "no-rep"
+      },
+      {
+        "start": 482,
+        "end": 531,
+        "label": "rep"
+      },
+      {
+        "start": 532,
+        "end": 581,
+        "label": "rep"
+      },
+      {
+        "start": 582,
+        "end": 629,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_front_m1_9_4.mp4",
+    "exercise": "squat",
+    "binary_label": "1111111110000",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 10,
+        "end": 57,
+        "label": "rep"
+      },
+      {
+        "start": 58,
+        "end": 105,
+        "label": "rep"
+      },
+      {
+        "start": 106,
+        "end": 151,
+        "label": "rep"
+      },
+      {
+        "start": 152,
+        "end": 193,
+        "label": "rep"
+      },
+      {
+        "start": 194,
+        "end": 236,
+        "label": "rep"
+      },
+      {
+        "start": 237,
+        "end": 282,
+        "label": "rep"
+      },
+      {
+        "start": 283,
+        "end": 329,
+        "label": "rep"
+      },
+      {
+        "start": 330,
+        "end": 378,
+        "label": "rep"
+      },
+      {
+        "start": 379,
+        "end": 430,
+        "label": "rep"
+      },
+      {
+        "start": 431,
+        "end": 484,
+        "label": "no-rep"
+      },
+      {
+        "start": 485,
+        "end": 530,
+        "label": "no-rep"
+      },
+      {
+        "start": 531,
+        "end": 604,
+        "label": "no-rep"
+      },
+      {
+        "start": 605,
+        "end": 652,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_front_m2_13_0.mp4",
+    "exercise": "squat",
+    "binary_label": "1111111111111",
+    "rep_count": 13,
+    "segments": [
+      {
+        "start": 2,
+        "end": 51,
+        "label": "rep"
+      },
+      {
+        "start": 52,
+        "end": 98,
+        "label": "rep"
+      },
+      {
+        "start": 99,
+        "end": 145,
+        "label": "rep"
+      },
+      {
+        "start": 148,
+        "end": 195,
+        "label": "rep"
+      },
+      {
+        "start": 196,
+        "end": 244,
+        "label": "rep"
+      },
+      {
+        "start": 245,
+        "end": 295,
+        "label": "rep"
+      },
+      {
+        "start": 296,
+        "end": 345,
+        "label": "rep"
+      },
+      {
+        "start": 346,
+        "end": 390,
+        "label": "rep"
+      },
+      {
+        "start": 391,
+        "end": 439,
+        "label": "rep"
+      },
+      {
+        "start": 440,
+        "end": 494,
+        "label": "rep"
+      },
+      {
+        "start": 495,
+        "end": 543,
+        "label": "rep"
+      },
+      {
+        "start": 544,
+        "end": 583,
+        "label": "rep"
+      },
+      {
+        "start": 584,
+        "end": 635,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_front_m3_9_3.mp4",
+    "exercise": "squat",
+    "binary_label": "010111111101",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 12,
+        "end": 51,
+        "label": "no-rep"
+      },
+      {
+        "start": 52,
+        "end": 93,
+        "label": "rep"
+      },
+      {
+        "start": 94,
+        "end": 135,
+        "label": "no-rep"
+      },
+      {
+        "start": 136,
+        "end": 179,
+        "label": "rep"
+      },
+      {
+        "start": 180,
+        "end": 222,
+        "label": "rep"
+      },
+      {
+        "start": 223,
+        "end": 265,
+        "label": "rep"
+      },
+      {
+        "start": 266,
+        "end": 310,
+        "label": "rep"
+      },
+      {
+        "start": 311,
+        "end": 357,
+        "label": "rep"
+      },
+      {
+        "start": 358,
+        "end": 405,
+        "label": "rep"
+      },
+      {
+        "start": 406,
+        "end": 450,
+        "label": "rep"
+      },
+      {
+        "start": 451,
+        "end": 502,
+        "label": "no-rep"
+      },
+      {
+        "start": 503,
+        "end": 541,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_front_m4_6_6.mp4",
+    "exercise": "squat",
+    "binary_label": "111111000000",
+    "rep_count": 6,
+    "segments": [
+      {
+        "start": 3,
+        "end": 44,
+        "label": "rep"
+      },
+      {
+        "start": 45,
+        "end": 91,
+        "label": "rep"
+      },
+      {
+        "start": 92,
+        "end": 133,
+        "label": "rep"
+      },
+      {
+        "start": 134,
+        "end": 179,
+        "label": "rep"
+      },
+      {
+        "start": 180,
+        "end": 227,
+        "label": "rep"
+      },
+      {
+        "start": 228,
+        "end": 267,
+        "label": "rep"
+      },
+      {
+        "start": 268,
+        "end": 311,
+        "label": "no-rep"
+      },
+      {
+        "start": 312,
+        "end": 354,
+        "label": "no-rep"
+      },
+      {
+        "start": 355,
+        "end": 394,
+        "label": "no-rep"
+      },
+      {
+        "start": 395,
+        "end": 440,
+        "label": "no-rep"
+      },
+      {
+        "start": 441,
+        "end": 488,
+        "label": "no-rep"
+      },
+      {
+        "start": 549,
+        "end": 595,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_front_w1_9_3.mp4",
+    "exercise": "squat",
+    "binary_label": "111100101111",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 29,
+        "end": 70,
+        "label": "rep"
+      },
+      {
+        "start": 71,
+        "end": 110,
+        "label": "rep"
+      },
+      {
+        "start": 111,
+        "end": 152,
+        "label": "rep"
+      },
+      {
+        "start": 153,
+        "end": 195,
+        "label": "rep"
+      },
+      {
+        "start": 196,
+        "end": 235,
+        "label": "no-rep"
+      },
+      {
+        "start": 236,
+        "end": 272,
+        "label": "no-rep"
+      },
+      {
+        "start": 273,
+        "end": 312,
+        "label": "rep"
+      },
+      {
+        "start": 313,
+        "end": 351,
+        "label": "no-rep"
+      },
+      {
+        "start": 352,
+        "end": 390,
+        "label": "rep"
+      },
+      {
+        "start": 391,
+        "end": 433,
+        "label": "rep"
+      },
+      {
+        "start": 433,
+        "end": 473,
+        "label": "rep"
+      },
+      {
+        "start": 474,
+        "end": 512,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_front_w2_9_3.mp4",
+    "exercise": "squat",
+    "binary_label": "111001011111",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 7,
+        "end": 52,
+        "label": "rep"
+      },
+      {
+        "start": 53,
+        "end": 95,
+        "label": "rep"
+      },
+      {
+        "start": 96,
+        "end": 141,
+        "label": "rep"
+      },
+      {
+        "start": 142,
+        "end": 181,
+        "label": "no-rep"
+      },
+      {
+        "start": 182,
+        "end": 225,
+        "label": "no-rep"
+      },
+      {
+        "start": 226,
+        "end": 271,
+        "label": "rep"
+      },
+      {
+        "start": 272,
+        "end": 312,
+        "label": "no-rep"
+      },
+      {
+        "start": 313,
+        "end": 358,
+        "label": "rep"
+      },
+      {
+        "start": 359,
+        "end": 406,
+        "label": "rep"
+      },
+      {
+        "start": 407,
+        "end": 454,
+        "label": "rep"
+      },
+      {
+        "start": 455,
+        "end": 500,
+        "label": "rep"
+      },
+      {
+        "start": 501,
+        "end": 540,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_front_w4_12_0.mp4",
+    "exercise": "squat",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 9,
+        "end": 60,
+        "label": "rep"
+      },
+      {
+        "start": 61,
+        "end": 107,
+        "label": "rep"
+      },
+      {
+        "start": 108,
+        "end": 158,
+        "label": "rep"
+      },
+      {
+        "start": 159,
+        "end": 204,
+        "label": "rep"
+      },
+      {
+        "start": 205,
+        "end": 251,
+        "label": "rep"
+      },
+      {
+        "start": 252,
+        "end": 299,
+        "label": "rep"
+      },
+      {
+        "start": 300,
+        "end": 348,
+        "label": "rep"
+      },
+      {
+        "start": 349,
+        "end": 396,
+        "label": "rep"
+      },
+      {
+        "start": 397,
+        "end": 441,
+        "label": "rep"
+      },
+      {
+        "start": 442,
+        "end": 492,
+        "label": "rep"
+      },
+      {
+        "start": 493,
+        "end": 543,
+        "label": "rep"
+      },
+      {
+        "start": 544,
+        "end": 583,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_side_m1_12_0.mp4",
+    "exercise": "squat",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 4,
+        "end": 48,
+        "label": "rep"
+      },
+      {
+        "start": 49,
+        "end": 91,
+        "label": "rep"
+      },
+      {
+        "start": 92,
+        "end": 135,
+        "label": "rep"
+      },
+      {
+        "start": 136,
+        "end": 180,
+        "label": "rep"
+      },
+      {
+        "start": 181,
+        "end": 222,
+        "label": "rep"
+      },
+      {
+        "start": 223,
+        "end": 267,
+        "label": "rep"
+      },
+      {
+        "start": 268,
+        "end": 313,
+        "label": "rep"
+      },
+      {
+        "start": 314,
+        "end": 360,
+        "label": "rep"
+      },
+      {
+        "start": 361,
+        "end": 408,
+        "label": "rep"
+      },
+      {
+        "start": 409,
+        "end": 457,
+        "label": "rep"
+      },
+      {
+        "start": 458,
+        "end": 510,
+        "label": "rep"
+      },
+      {
+        "start": 511,
+        "end": 562,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_side_m2_9_3.mp4",
+    "exercise": "squat",
+    "binary_label": "111011110011",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 20,
+        "end": 65,
+        "label": "rep"
+      },
+      {
+        "start": 66,
+        "end": 112,
+        "label": "rep"
+      },
+      {
+        "start": 113,
+        "end": 165,
+        "label": "rep"
+      },
+      {
+        "start": 164,
+        "end": 203,
+        "label": "no-rep"
+      },
+      {
+        "start": 204,
+        "end": 254,
+        "label": "rep"
+      },
+      {
+        "start": 255,
+        "end": 301,
+        "label": "rep"
+      },
+      {
+        "start": 302,
+        "end": 347,
+        "label": "rep"
+      },
+      {
+        "start": 348,
+        "end": 396,
+        "label": "rep"
+      },
+      {
+        "start": 397,
+        "end": 440,
+        "label": "no-rep"
+      },
+      {
+        "start": 441,
+        "end": 486,
+        "label": "no-rep"
+      },
+      {
+        "start": 487,
+        "end": 535,
+        "label": "rep"
+      },
+      {
+        "start": 536,
+        "end": 576,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_side_m32_9_3.mp4",
+    "exercise": "squat",
+    "binary_label": "111111111000",
+    "rep_count": 9,
+    "segments": [
+      {
+        "start": 8,
+        "end": 50,
+        "label": "rep"
+      },
+      {
+        "start": 51,
+        "end": 91,
+        "label": "rep"
+      },
+      {
+        "start": 92,
+        "end": 131,
+        "label": "rep"
+      },
+      {
+        "start": 132,
+        "end": 171,
+        "label": "rep"
+      },
+      {
+        "start": 172,
+        "end": 212,
+        "label": "rep"
+      },
+      {
+        "start": 213,
+        "end": 256,
+        "label": "rep"
+      },
+      {
+        "start": 257,
+        "end": 297,
+        "label": "rep"
+      },
+      {
+        "start": 298,
+        "end": 341,
+        "label": "rep"
+      },
+      {
+        "start": 342,
+        "end": 389,
+        "label": "rep"
+      },
+      {
+        "start": 390,
+        "end": 427,
+        "label": "no-rep"
+      },
+      {
+        "start": 428,
+        "end": 464,
+        "label": "no-rep"
+      },
+      {
+        "start": 465,
+        "end": 504,
+        "label": "no-rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_side_m3_11_0.mp4",
+    "exercise": "squat",
+    "binary_label": "11111111111",
+    "rep_count": 11,
+    "segments": [
+      {
+        "start": 6,
+        "end": 51,
+        "label": "rep"
+      },
+      {
+        "start": 52,
+        "end": 90,
+        "label": "rep"
+      },
+      {
+        "start": 91,
+        "end": 127,
+        "label": "rep"
+      },
+      {
+        "start": 128,
+        "end": 171,
+        "label": "rep"
+      },
+      {
+        "start": 172,
+        "end": 214,
+        "label": "rep"
+      },
+      {
+        "start": 215,
+        "end": 260,
+        "label": "rep"
+      },
+      {
+        "start": 261,
+        "end": 301,
+        "label": "rep"
+      },
+      {
+        "start": 302,
+        "end": 342,
+        "label": "rep"
+      },
+      {
+        "start": 343,
+        "end": 386,
+        "label": "rep"
+      },
+      {
+        "start": 387,
+        "end": 430,
+        "label": "rep"
+      },
+      {
+        "start": 431,
+        "end": 465,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_side_m4_11_1.mp4",
+    "exercise": "squat",
+    "binary_label": "011111111111",
+    "rep_count": 11,
+    "segments": [
+      {
+        "start": 0,
+        "end": 41,
+        "label": "no-rep"
+      },
+      {
+        "start": 42,
+        "end": 91,
+        "label": "rep"
+      },
+      {
+        "start": 92,
+        "end": 141,
+        "label": "rep"
+      },
+      {
+        "start": 142,
+        "end": 189,
+        "label": "rep"
+      },
+      {
+        "start": 190,
+        "end": 237,
+        "label": "rep"
+      },
+      {
+        "start": 238,
+        "end": 283,
+        "label": "rep"
+      },
+      {
+        "start": 284,
+        "end": 333,
+        "label": "rep"
+      },
+      {
+        "start": 334,
+        "end": 382,
+        "label": "rep"
+      },
+      {
+        "start": 383,
+        "end": 434,
+        "label": "rep"
+      },
+      {
+        "start": 435,
+        "end": 487,
+        "label": "rep"
+      },
+      {
+        "start": 488,
+        "end": 537,
+        "label": "rep"
+      },
+      {
+        "start": 538,
+        "end": 579,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_side_w1_12_0.mp4",
+    "exercise": "squat",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 60,
+        "end": 103,
+        "label": "rep"
+      },
+      {
+        "start": 104,
+        "end": 142,
+        "label": "rep"
+      },
+      {
+        "start": 143,
+        "end": 181,
+        "label": "rep"
+      },
+      {
+        "start": 182,
+        "end": 221,
+        "label": "rep"
+      },
+      {
+        "start": 222,
+        "end": 261,
+        "label": "rep"
+      },
+      {
+        "start": 262,
+        "end": 303,
+        "label": "rep"
+      },
+      {
+        "start": 304,
+        "end": 345,
+        "label": "rep"
+      },
+      {
+        "start": 346,
+        "end": 386,
+        "label": "rep"
+      },
+      {
+        "start": 387,
+        "end": 430,
+        "label": "rep"
+      },
+      {
+        "start": 431,
+        "end": 473,
+        "label": "rep"
+      },
+      {
+        "start": 474,
+        "end": 512,
+        "label": "rep"
+      },
+      {
+        "start": 513,
+        "end": 554,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_side_w2_12_0.mp4",
+    "exercise": "squat",
+    "binary_label": "111111111111",
+    "rep_count": 12,
+    "segments": [
+      {
+        "start": 8,
+        "end": 53,
+        "label": "rep"
+      },
+      {
+        "start": 54,
+        "end": 94,
+        "label": "rep"
+      },
+      {
+        "start": 95,
+        "end": 139,
+        "label": "rep"
+      },
+      {
+        "start": 140,
+        "end": 185,
+        "label": "rep"
+      },
+      {
+        "start": 186,
+        "end": 240,
+        "label": "rep"
+      },
+      {
+        "start": 241,
+        "end": 285,
+        "label": "rep"
+      },
+      {
+        "start": 286,
+        "end": 336,
+        "label": "rep"
+      },
+      {
+        "start": 337,
+        "end": 384,
+        "label": "rep"
+      },
+      {
+        "start": 385,
+        "end": 438,
+        "label": "rep"
+      },
+      {
+        "start": 439,
+        "end": 489,
+        "label": "rep"
+      },
+      {
+        "start": 490,
+        "end": 540,
+        "label": "rep"
+      },
+      {
+        "start": 541,
+        "end": 592,
+        "label": "rep"
+      }
+    ]
+  },
+  {
+    "filename": "squat_side_w4_7_6.mp4",
+    "exercise": "squat",
+    "binary_label": "0011100111001",
+    "rep_count": 7,
+    "segments": [
+      {
+        "start": 13,
+        "end": 58,
+        "label": "no-rep"
+      },
+      {
+        "start": 59,
+        "end": 103,
+        "label": "no-rep"
+      },
+      {
+        "start": 104,
+        "end": 147,
+        "label": "rep"
+      },
+      {
+        "start": 148,
+        "end": 198,
+        "label": "rep"
+      },
+      {
+        "start": 199,
+        "end": 243,
+        "label": "rep"
+      },
+      {
+        "start": 244,
+        "end": 290,
+        "label": "no-rep"
+      },
+      {
+        "start": 291,
+        "end": 335,
+        "label": "no-rep"
+      },
+      {
+        "start": 336,
+        "end": 380,
+        "label": "rep"
+      },
+      {
+        "start": 381,
+        "end": 429,
+        "label": "rep"
+      },
+      {
+        "start": 430,
+        "end": 477,
+        "label": "rep"
+      },
+      {
+        "start": 478,
+        "end": 526,
+        "label": "no-rep"
+      },
+      {
+        "start": 527,
+        "end": 572,
+        "label": "no-rep"
+      },
+      {
+        "start": 573,
+        "end": 617,
+        "label": "rep"
+      }
+    ]
+  }
+]
